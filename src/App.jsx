@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, Route, Routes, useNavigate, useOutletContext, useParams } from 'react-router-dom';
 import { getSummary, loadCountries } from './api/data.js';
 import { buildGraph, countryName, crossings, dailyIndex, gameReducer, initialGame, scoreGame, shortestPath, timedScore, timePenalty, withinCrossings } from './lib/borders.js';
