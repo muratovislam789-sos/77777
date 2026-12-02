@@ -6,7 +6,7 @@ const graph = buildGraph(fixture);
 
 describe('graph construction and traversal', () => {
   it('builds sorted neighbors for every country', () => expect(graph.get('KAZ')).toEqual(['CHN', 'KGZ', 'RUS', 'TKM', 'UZB']));
-  it('makes one-way source data symmetric', () => expect(graph.get('FRA')).toContain('DEU'));
+  it('makes one-way source data symmetric', () => { const oneWay = buildGraph([{ cca3: 'AAA', borders: ['BBB'] }, { cca3: 'BBB', borders: [] }]); expect(oneWay.get('BBB')).toEqual(['AAA']); });
   it('drops border codes missing from dataset', () => expect(buildGraph([{ cca3: 'AAA', borders: ['BBB'] }]).get('AAA')).toEqual([]));
   it('stores empty arrays for countries without borders', () => expect(graph.get('GBR')).toEqual([]));
   it('finds the alphabetical shortest route', () => expect(shortestPath(graph, 'KAZ', 'FRA')).toEqual(['KAZ', 'RUS', 'POL', 'DEU', 'FRA']));
