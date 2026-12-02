@@ -1,0 +1,14 @@
+[
+  { "cca3": "KAZ", "cca2": "KZ", "name": { "common": "Kazakhstan" }, "translations": { "rus": { "common": "Казахстан" } }, "capital": ["Astana"], "landlocked": true, "borders": ["RUS", "CHN", "KGZ", "UZB", "TKM"] },
+  { "cca3": "RUS", "cca2": "RU", "name": { "common": "Russia" }, "translations": { "rus": { "common": "Россия" } }, "capital": ["Moscow"], "landlocked": false, "borders": ["KAZ", "POL"] },
+  { "cca3": "CHN", "cca2": "CN", "name": { "common": "China" }, "translations": { "rus": { "common": "Китай" } }, "capital": ["Beijing"], "landlocked": false, "borders": ["KAZ"] },
+  { "cca3": "KGZ", "cca2": "KG", "name": { "common": "Kyrgyzstan" }, "translations": { "rus": { "common": "Киргизия" } }, "capital": ["Bishkek"], "landlocked": true, "borders": ["KAZ", "UZB"] },
+  { "cca3": "UZB", "cca2": "UZ", "name": { "common": "Uzbekistan" }, "translations": { "rus": { "common": "Узбекистан" } }, "capital": ["Tashkent"], "landlocked": true, "borders": ["KAZ", "KGZ", "TKM"] },
+  { "cca3": "TKM", "cca2": "TM", "name": { "common": "Turkmenistan" }, "translations": { "rus": { "common": "Туркмения" } }, "capital": ["Ashgabat"], "landlocked": true, "borders": ["KAZ", "UZB"] },
+  { "cca3": "POL", "cca2": "PL", "name": { "common": "Poland" }, "translations": { "rus": { "common": "Польша" } }, "capital": ["Warsaw"], "landlocked": false, "borders": ["DEU", "RUS"] },
+  { "cca3": "DEU", "cca2": "DE", "name": { "common": "Germany" }, "translations": { "rus": { "common": "Германия" } }, "capital": ["Berlin"], "landlocked": false, "borders": ["POL", "FRA"] },
+  { "cca3": "FRA", "cca2": "FR", "name": { "common": "France" }, "translations": { "rus": { "common": "Франция" } }, "capital": ["Paris"], "landlocked": false, "borders": ["DEU"] },
+  { "cca3": "GBR", "cca2": "GB", "name": { "common": "United Kingdom" }, "translations": { "rus": { "common": "Великобритания" } }, "capital": ["London"], "landlocked": false, "borders": [] },
+  { "cca3": "LIE", "cca2": "LI", "name": { "common": "Liechtenstein" }, "translations": { "rus": { "common": "Лихтенштейн" } }, "capital": ["Vaduz"], "landlocked": true, "borders": ["CHE"] },
+  { "cca3": "CHE", "cca2": "CH", "name": { "common": "Switzerland" }, "translations": { "rus": { "common": "Швейцария" } }, "capital": ["Bern"], "landlocked": true, "borders": ["LIE"] }
+]
